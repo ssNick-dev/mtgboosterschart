@@ -4,7 +4,7 @@
       "price": 131.4,
       "ev": 44.07429166666667,
       "net_ev": 34.422695027912624,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 33.542078893962454
     },
@@ -12,7 +12,7 @@
       "price": 9.48,
       "ev": 7.979094176366845,
       "net_ev": 3.886468495000001,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 84.16766008825785
     },
@@ -20,7 +20,7 @@
       "price": 27.04,
       "ev": 15.106268333333333,
       "net_ev": 10.141306383377632,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 55.86637697238659
     },
@@ -28,7 +28,7 @@
       "price": 4.35,
       "ev": 5.394538685978837,
       "net_ev": 2.099394867349207,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 124.0123835857204
     },
@@ -36,7 +36,7 @@
       "price": 71.31,
       "ev": 30.478771666666667,
       "net_ev": 23.59539638251266,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 42.74123077642219
     },
@@ -44,7 +44,7 @@
       "price": 7.77,
       "ev": 7.298636666666667,
       "net_ev": 3.8816986903694537,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 93.93354783354783
     },
@@ -52,7 +52,7 @@
       "price": 43.26,
       "ev": 19.057008333333332,
       "net_ev": 13.298725558933318,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 44.05226151949453
     },
@@ -60,7 +60,7 @@
       "price": 5.05,
       "ev": 5.275650311527502,
       "net_ev": 2.38205841090951,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 104.4683230005446
     },
@@ -68,7 +68,7 @@
       "price": 75.61,
       "ev": 44.5982789430874,
       "net_ev": 36.0205615286431,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 58.984630264630866
     },
@@ -76,7 +76,7 @@
       "price": 10.46,
       "ev": 8.390442678528522,
       "net_ev": 5.015320896519042,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 80.21455715610442
     },
@@ -84,7 +84,7 @@
       "price": 80.79,
       "ev": 45.679141666666666,
       "net_ev": 34.995444208648976,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 56.54058876923711
     },
@@ -92,7 +92,7 @@
       "price": 6.76,
       "ev": 7.730836445958866,
       "net_ev": 3.8878908322023125,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 114.36148588696548
     },
@@ -100,7 +100,7 @@
       "price": 161.8,
       "ev": 79.51127333333334,
       "net_ev": 67.33415566230421,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 49.141701689328386
     },
@@ -108,7 +108,7 @@
       "price": 12.35,
       "ev": 9.143385,
       "net_ev": 5.561511685878169,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 74.0355060728745
     },
@@ -116,7 +116,7 @@
       "price": 52.75,
       "ev": 41.228845,
       "net_ev": 32.216015393368345,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 78.15894786729858
     },
@@ -124,7 +124,7 @@
       "price": 5.17,
       "ev": 4.5304166666666665,
       "net_ev": 1.772527897121386,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 87.62894906511927
     },
@@ -132,7 +132,7 @@
       "price": 52.31,
       "ev": 31.63318,
       "net_ev": 24.117015288626256,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 60.4725291531256
     },
@@ -140,7 +140,7 @@
       "price": 10.63,
       "ev": 9.217815,
       "net_ev": 4.923814789009339,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 86.71509877704608
     },
@@ -148,7 +148,7 @@
       "price": 94.93,
       "ev": 56.62235833333333,
       "net_ev": 44.5883937121511,
-      "confidence": 87,
+      "confidence": 84,
       "risk": "Low",
       "roi": 59.64643245900487
     },
@@ -156,7 +156,7 @@
       "price": 12.18,
       "ev": 12.859573489733359,
       "net_ev": 8.50314238267403,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 105.57942109797503
     },
@@ -164,7 +164,7 @@
       "price": 37.73,
       "ev": 24.219241302378553,
       "net_ev": 18.125603640517067,
-      "confidence": 99,
+      "confidence": 96,
       "risk": "Medium",
       "roi": 64.19093904685543
     },
@@ -172,7 +172,7 @@
       "price": 5.8,
       "ev": 6.867521666666667,
       "net_ev": 3.837154798244535,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 118.4055459770115
     },
@@ -180,7 +180,7 @@
       "price": 41.53,
       "ev": 32.01875952501848,
       "net_ev": 24.738420426780074,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 77.09790398511554
     },
@@ -188,7 +188,7 @@
       "price": 4.79,
       "ev": 4.617776666666667,
       "net_ev": 1.993638651493446,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 96.40452331245652
     },
@@ -196,7 +196,7 @@
       "price": 48.46,
       "ev": 27.403533978496036,
       "net_ev": 20.82509343152321,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 56.54877007531167
     },
@@ -204,7 +204,7 @@
       "price": 7.16,
       "ev": 7.803291876863704,
       "net_ev": 4.482334958864996,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 108.98452341988414
     },
@@ -212,7 +212,7 @@
       "price": 173.46,
       "ev": 83.46312020676066,
       "net_ev": 70.81386712168413,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Low",
       "roi": 48.1166379607752
     },
@@ -220,7 +220,7 @@
       "price": 115.2,
       "ev": 47.93732,
       "net_ev": 38.9516115886448,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Low",
       "roi": 41.61225694444444
     },
@@ -228,7 +228,7 @@
       "price": 49.14,
       "ev": 29.478200054733147,
       "net_ev": 22.047439848849034,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 59.988197099579054
     },
@@ -236,7 +236,7 @@
       "price": 6.34,
       "ev": 5.23989976201869,
       "net_ev": 2.2519378521016074,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 82.64826123057871
     },
@@ -244,7 +244,7 @@
       "price": 52.39,
       "ev": 23.29662,
       "net_ev": 18.089220355246376,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 44.46768467264745
     },
@@ -252,7 +252,7 @@
       "price": 4.97,
       "ev": 5.236535089308532,
       "net_ev": 2.136767415055167,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 105.36287906053386
     },
@@ -260,7 +260,7 @@
       "price": 48.53,
       "ev": 35.37801,
       "net_ev": 26.615025867058577,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 72.89925819080982
     },
@@ -268,7 +268,7 @@
       "price": 7.62,
       "ev": 6.457802524270433,
       "net_ev": 3.099385058089233,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 84.74806462297157
     },
@@ -276,7 +276,7 @@
       "price": 57.5,
       "ev": 37.421820778959656,
       "net_ev": 29.316458026479296,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 65.08142744166896
     },
@@ -284,7 +284,7 @@
       "price": 5.06,
       "ev": 6.227624628088478,
       "net_ev": 2.8885790710024435,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 123.07558553534541
     },
@@ -292,7 +292,7 @@
       "price": 39.26,
       "ev": 24.136003333333335,
       "net_ev": 18.260107614988105,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 61.47733910680932
     },
@@ -300,7 +300,7 @@
       "price": 4.33,
       "ev": 4.559255,
       "net_ev": 1.7035345428896496,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 105.2945727482679
     },
@@ -308,7 +308,7 @@
       "price": 37.79,
       "ev": 29.715956666666667,
       "net_ev": 22.32370153399473,
-      "confidence": 88,
+      "confidence": 85,
       "risk": "Medium",
       "roi": 78.63444473846697
     },
@@ -316,7 +316,7 @@
       "price": 5.0,
       "ev": 6.37614,
       "net_ev": 3.3393455829855965,
-      "confidence": 100,
+      "confidence": 97,
       "risk": "Medium",
       "roi": 127.5228
     }
@@ -16772,6 +16772,328 @@
         "ev": 6.37614,
         "net_ev": 3.3393455829855965,
         "confidence": 100,
+        "risk": "Medium",
+        "roi": 127.5228
+      }
+    },
+    "2026-12-16": {
+      "collector:BLB": {
+        "price": 131.4,
+        "ev": 44.07429166666667,
+        "net_ev": 34.422695027912624,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 33.542078893962454
+      },
+      "play:BLB": {
+        "price": 9.48,
+        "ev": 7.979094176366845,
+        "net_ev": 3.886468495000001,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 84.16766008825785
+      },
+      "collector:DFT": {
+        "price": 27.04,
+        "ev": 15.106268333333333,
+        "net_ev": 10.141306383377632,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 55.86637697238659
+      },
+      "play:DFT": {
+        "price": 4.35,
+        "ev": 5.394538685978837,
+        "net_ev": 2.099394867349207,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 124.0123835857204
+      },
+      "collector:DSK": {
+        "price": 71.31,
+        "ev": 30.478771666666667,
+        "net_ev": 23.59539638251266,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 42.74123077642219
+      },
+      "play:DSK": {
+        "price": 7.77,
+        "ev": 7.298636666666667,
+        "net_ev": 3.8816986903694537,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 93.93354783354783
+      },
+      "collector:ECL": {
+        "price": 43.26,
+        "ev": 19.057008333333332,
+        "net_ev": 13.298725558933318,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 44.05226151949453
+      },
+      "play:ECL": {
+        "price": 5.05,
+        "ev": 5.275650311527502,
+        "net_ev": 2.38205841090951,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 104.4683230005446
+      },
+      "collector:EOE": {
+        "price": 75.61,
+        "ev": 44.5982789430874,
+        "net_ev": 36.0205615286431,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 58.984630264630866
+      },
+      "play:EOE": {
+        "price": 10.46,
+        "ev": 8.390442678528522,
+        "net_ev": 5.015320896519042,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 80.21455715610442
+      },
+      "collector:FDN": {
+        "price": 80.79,
+        "ev": 45.679141666666666,
+        "net_ev": 34.995444208648976,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 56.54058876923711
+      },
+      "play:FDN": {
+        "price": 6.76,
+        "ev": 7.730836445958866,
+        "net_ev": 3.8878908322023125,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 114.36148588696548
+      },
+      "collector:FIN": {
+        "price": 161.8,
+        "ev": 79.51127333333334,
+        "net_ev": 67.33415566230421,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 49.141701689328386
+      },
+      "play:FIN": {
+        "price": 12.35,
+        "ev": 9.143385,
+        "net_ev": 5.561511685878169,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 74.0355060728745
+      },
+      "collector:HOB": {
+        "price": 52.75,
+        "ev": 41.228845,
+        "net_ev": 32.216015393368345,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 78.15894786729858
+      },
+      "play:HOB": {
+        "price": 5.17,
+        "ev": 4.5304166666666665,
+        "net_ev": 1.772527897121386,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 87.62894906511927
+      },
+      "collector:INR": {
+        "price": 52.31,
+        "ev": 31.63318,
+        "net_ev": 24.117015288626256,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 60.4725291531256
+      },
+      "play:INR": {
+        "price": 10.63,
+        "ev": 9.217815,
+        "net_ev": 4.923814789009339,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 86.71509877704608
+      },
+      "collector:MH3": {
+        "price": 94.93,
+        "ev": 56.62235833333333,
+        "net_ev": 44.5883937121511,
+        "confidence": 84,
+        "risk": "Low",
+        "roi": 59.64643245900487
+      },
+      "play:MH3": {
+        "price": 12.18,
+        "ev": 12.859573489733359,
+        "net_ev": 8.50314238267403,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 105.57942109797503
+      },
+      "collector:MKM": {
+        "price": 37.73,
+        "ev": 24.219241302378553,
+        "net_ev": 18.125603640517067,
+        "confidence": 96,
+        "risk": "Medium",
+        "roi": 64.19093904685543
+      },
+      "play:MKM": {
+        "price": 5.8,
+        "ev": 6.867521666666667,
+        "net_ev": 3.837154798244535,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 118.4055459770115
+      },
+      "collector:MSH": {
+        "price": 41.53,
+        "ev": 32.01875952501848,
+        "net_ev": 24.738420426780074,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 77.09790398511554
+      },
+      "play:MSH": {
+        "price": 4.79,
+        "ev": 4.617776666666667,
+        "net_ev": 1.993638651493446,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 96.40452331245652
+      },
+      "collector:OTJ": {
+        "price": 48.46,
+        "ev": 27.403533978496036,
+        "net_ev": 20.82509343152321,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 56.54877007531167
+      },
+      "play:OTJ": {
+        "price": 7.16,
+        "ev": 7.803291876863704,
+        "net_ev": 4.482334958864996,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 108.98452341988414
+      },
+      "collector:PIP": {
+        "price": 173.46,
+        "ev": 83.46312020676066,
+        "net_ev": 70.81386712168413,
+        "confidence": 97,
+        "risk": "Low",
+        "roi": 48.1166379607752
+      },
+      "collector:RVR": {
+        "price": 115.2,
+        "ev": 47.93732,
+        "net_ev": 38.9516115886448,
+        "confidence": 97,
+        "risk": "Low",
+        "roi": 41.61225694444444
+      },
+      "collector:SOS": {
+        "price": 49.14,
+        "ev": 29.478200054733147,
+        "net_ev": 22.047439848849034,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 59.988197099579054
+      },
+      "play:SOS": {
+        "price": 6.34,
+        "ev": 5.23989976201869,
+        "net_ev": 2.2519378521016074,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 82.64826123057871
+      },
+      "collector:SPM": {
+        "price": 52.39,
+        "ev": 23.29662,
+        "net_ev": 18.089220355246376,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 44.46768467264745
+      },
+      "play:SPM": {
+        "price": 4.97,
+        "ev": 5.236535089308532,
+        "net_ev": 2.136767415055167,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 105.36287906053386
+      },
+      "collector:TDM": {
+        "price": 48.53,
+        "ev": 35.37801,
+        "net_ev": 26.615025867058577,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 72.89925819080982
+      },
+      "play:TDM": {
+        "price": 7.62,
+        "ev": 6.457802524270433,
+        "net_ev": 3.099385058089233,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 84.74806462297157
+      },
+      "collector:TLA": {
+        "price": 57.5,
+        "ev": 37.421820778959656,
+        "net_ev": 29.316458026479296,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 65.08142744166896
+      },
+      "play:TLA": {
+        "price": 5.06,
+        "ev": 6.227624628088478,
+        "net_ev": 2.8885790710024435,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 123.07558553534541
+      },
+      "collector:TMT": {
+        "price": 39.26,
+        "ev": 24.136003333333335,
+        "net_ev": 18.260107614988105,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 61.47733910680932
+      },
+      "play:TMT": {
+        "price": 4.33,
+        "ev": 4.559255,
+        "net_ev": 1.7035345428896496,
+        "confidence": 97,
+        "risk": "Medium",
+        "roi": 105.2945727482679
+      },
+      "collector:TRK": {
+        "price": 37.79,
+        "ev": 29.715956666666667,
+        "net_ev": 22.32370153399473,
+        "confidence": 85,
+        "risk": "Medium",
+        "roi": 78.63444473846697
+      },
+      "play:TRK": {
+        "price": 5.0,
+        "ev": 6.37614,
+        "net_ev": 3.3393455829855965,
+        "confidence": 97,
         "risk": "Medium",
         "roi": 127.5228
       }
